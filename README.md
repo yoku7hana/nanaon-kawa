@@ -26,11 +26,14 @@ The author (yoku7hana) accepts no liability for any third-party use, adaptation,
 作者（yoku7hana）不对本内容的任何第三方使用、改编或衍生作品承担责任。
 
 ## 🌿 List 列表
-Each piece's production stage is marked with [Feathercount](vocab/feathercount/).<br>
-每首的制作阶段使用[羽翼成熟度](vocab/feathercount/)标注。<br>
-![Incubating 孵化中](LXVF_0001.png) Incubating 孵化中 →![Hatching 雏形](LXVF_0002.png) Hatching 雏形 → ![Fledged 足以飞翔](LXVF_0003.png) Fledged 足以飞翔
+Each work's production stage is marked with [Feathercount](https://github.com/yoku7hana/fantasy-lexicon/tree/main/vocab/feathercount).<br>
+每首的制作阶段使用[羽翼成熟度](https://github.com/yoku7hana/fantasy-lexicon/tree/main/vocab/feathercount)标注。<br>![Incubating 孵化中](pieces/LXVF_0001.png) Incubating 孵化中 → ![Hatching 雏形](pieces/LXVF_0002.png) Hatching 雏形 → ![Fledged 足以飞翔](pieces/LXVF_0003.png) Fledged 足以飞翔
 
 ### 📂 songs list 歌曲列表
 
-1. ![Hatching 雏形](LXVF_0002.png) [Equality 平等](songs/) — NK_0001
-2. ![Incubating 孵化中](LXVF_0001.png) [Kapok Season 木棉季节](songs/) — NK_0002
+1. ![Fledged 足以飞翔](pieces/LXVF_0003.png) [Flower of Equality 平等之花](songs/NKS_0001/) — NKS_0001
+2. ![Fledged 足以飞翔](pieces/LXVF_0003.png) [Birthday 生日](songs/NKS_0002/) — NKS_0002
+
+### 📂 pieces list 乐曲列表
+
+1. ![Fledged 足以飞翔](pieces/LXVF_0003.png) [To Jialuhe Riverside 去甲虏河畔](pieces/NKP_0001/)
