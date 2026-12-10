@@ -1,5 +1,5 @@
 # Flower of Equality 平等之花
-130 4/4 A♯
+130 A♯ 4/4
 
 - [mid](NKS_0001_melody.mid) melody 旋律
 - [xml](NKS_0001_melody.musicxml) melody 旋律
