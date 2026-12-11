@@ -15,9 +15,6 @@ Lyrical and narrative songs and instrumental pieces flow here forever, until the
 © 2026 yoku7hana. Licensed under CC BY 4.0.<br>
 所有内容在 CC BY 4.0 下开源。
 
-Words and music only. Recordings are not included.<br>
-仅授权词曲；录音不在其中。
-
 Free to use, share, adapt, and use commercially. Please give credit to yoku7hana.<br>
 自由使用、传播、修改，以及商业使用。请署名 yoku7hana。
 
